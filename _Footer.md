@@ -1,1 +1,3 @@
-**›** [[1. O Desafio CNJ Inova 2020|1.--O-Desafio-CNJ-Inova-2020]]
+**›** [Repositório Oficial - GitHub](https://github.com/FlaviaLopes/CNJINOVA-DESAFIO2)
+
+**›** [Vídeo Pitch - Youtube]()
